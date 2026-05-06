@@ -130,7 +130,9 @@ npm run preview
 
 ## Deploy
 
-O projeto está configurado para deploy em plataformas de hospedagem estática (GitHub Pages, Netlify, Vercel). O `vite.config.js` usa `base: './'` e o roteador usa `HashRouter`, garantindo que todos os links funcionem sem servidor.
+🌐 **Acesse o projeto online:** [https://KauaAissa.github.io/neocognix-lab/](https://KauaAissa.github.io/neocognix-lab/)
+
+O projeto está hospedado no **GitHub Pages**. O `vite.config.js` usa `base: '/neocognix-lab/'` e o roteador usa `HashRouter`, garantindo que todos os links funcionem sem servidor.
 
 ---
 
@@ -161,4 +163,12 @@ futuristic-lab/
 
 ---
 
-*Desenvolvido com React + Vite + Framer Motion*
+## 📌 Autor
+
+Desenvolvido por **Kauã Aissa** 💻
+<img src="assets/blackcat.png" alt="Logo Gato Preto" width="120" align="right" />
+
+🔗 [LinkedIn](https://www.linkedin.com/in/kauaaissa)  
+🔗 [GitHub](https://github.com/KauaAissa)
+
+---
